@@ -1,0 +1,58 @@
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 24px; }
+
+/* ---------- Course card (poora card ek link hai) ---------- */
+.course { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; color: var(--text); text-decoration: none; transition: box-shadow 0.15s, transform 0.15s; }
+.course:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+.course-img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--soft); }
+.course-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.course-cat { color: var(--blue); font-weight: 600; font-size: 0.9rem; }
+.course h3 { font-size: 1.15rem; }
+.course:hover h3 { color: var(--blue); }
+.course-by { color: var(--muted); }
+.course-meta { color: var(--muted); font-size: 0.92rem; }
+.course-extra { color: var(--ok); font-size: 0.92rem; font-weight: 600; }
+.course-foot { margin-top: auto; padding-top: 12px; }
+.price { font-weight: 700; font-size: 1.1rem; color: var(--navy); }
+.price-free { color: var(--ok); }
+
+/* ---------- Courses page ---------- */
+.page-head { display: flex; flex-direction: column; gap: 6px; }
+.toolbar { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.toolbar form { flex: 1; min-width: 240px; display: flex; border: 1px solid #aab6cc; border-radius: 999px; overflow: hidden; background: #fff; }
+.toolbar form:focus-within { outline: 3px solid rgba(0, 86, 210, 0.35); border-color: var(--blue); }
+.toolbar form input { flex: 1; min-width: 0; border: none; outline: none; padding: 10px 18px; background: transparent; }
+.toolbar select { border-radius: 999px; padding: 10px 16px; }
+.empty { border: 1px dashed #9aa7bf; border-radius: 12px; background: var(--soft2); padding: 40px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+
+/* ---------- Course detail ---------- */
+.detail-wrap { background: linear-gradient(180deg, var(--soft) 0, var(--soft) 300px, #fff 300px); }
+.detail-grid { max-width: 1200px; margin: 0 auto; padding: 36px 24px 64px; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); gap: 48px; align-items: start; }
+.detail-main { display: flex; flex-direction: column; gap: 18px; }
+.crumbs { font-size: 0.95rem; color: var(--muted); }
+.crumbs a { text-decoration: none; }
+.lead { font-size: 1.15rem; color: var(--muted); }
+.tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.tag { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: 0.92rem; font-weight: 600; color: var(--navy); }
+.detail-main h2 { margin-top: 36px; }
+.about { max-width: 66ch; font-size: 1.08rem; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+.facts div { padding: 16px 18px; border-right: 1px solid var(--line); }
+.facts div:last-child { border-right: none; }
+.facts dt { color: var(--muted); font-size: 0.9rem; }
+.facts dd { font-weight: 700; color: var(--navy); }
+
+.enroll-card { position: sticky; top: 88px; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+.enroll-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.enroll-body { padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+.big-price { font-size: 2rem; font-weight: 700; color: var(--navy); line-height: 1; }
+.btn-block { width: 100%; padding: 14px; font-size: 1.05rem; }
+.btn-done { background: var(--ok); border-color: var(--ok); cursor: default; }
+.btn-done:hover { background: var(--ok); border-color: var(--ok); }
+
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+
+@media (max-width: 860px) {
+  .detail-grid { grid-template-columns: 1fr; gap: 28px; }
+  .enroll-card { position: static; order: -1; }
+  .detail-wrap { background: linear-gradient(180deg, var(--soft) 0, var(--soft) 120px, #fff 120px); }
+}

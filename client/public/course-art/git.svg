@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a33"/><stop offset="1" stop-color="#2c4d8c"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<rect x="50" y="40" width="250" height="96" rx="12" fill="#0a1226"/><circle cx="72" cy="60" r="5" fill="#ff6b6b"/><circle cx="90" cy="60" r="5" fill="#ffc857"/><circle cx="108" cy="60" r="5" fill="#3dcb8c"/>
+<text x="68" y="104" font-size="22" font-family="Courier New, monospace" font-weight="700" fill="#7ee0c3">&gt;_ git merge</text>
+<g fill="none" stroke-width="8" stroke-linecap="round"><path d="M70 250H570" stroke="#7aa7ff"/><path d="M190 250C220 250 220 190 260 190H380C420 190 420 250 450 250" stroke="#ffd166"/><path d="M130 250C160 250 160 310 200 310H320C360 310 360 250 390 250" stroke="#ff8fb8"/></g>
+<g stroke="#0f1a33" stroke-width="5"><circle cx="70" cy="250" r="15" fill="#7aa7ff"/><circle cx="190" cy="250" r="15" fill="#7aa7ff"/><circle cx="320" cy="190" r="15" fill="#ffd166"/><circle cx="450" cy="250" r="15" fill="#7aa7ff"/><circle cx="570" cy="250" r="15" fill="#7aa7ff"/><circle cx="260" cy="310" r="15" fill="#ff8fb8"/></g></svg>
